@@ -1,0 +1,10 @@
+# Ignore environment variables for security
+.env
+
+# Ignore generated dashboard files
+docker-compose.yml
+nginx/
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db
