@@ -25,7 +25,7 @@ No more staring at terminal text. Just run one script and open your browser.
 
 ## 📸 Screenshots
 
-*(Add a screenshot of your dashboard here! It makes the repository 10x more appealing.)*
+![XMR Mining Control Center Dashboard](screenshot.png)
 
 ## 🛠️ Prerequisites
 
