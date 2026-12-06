@@ -57,7 +57,7 @@ Access your Dashboard:
 Open your web browser and navigate to:
 http://YOUR_IP_ADDRESS:23472
 
-⚙️ Configuration
+## ⚙️ Configuration
 We keep your wallet address safe. On the first run, the script generates a .env file.
 
 To change your wallet, pool, or worker name:
@@ -66,7 +66,7 @@ To change your wallet, pool, or worker name:
    ```
 This will open the .env file in your default text editor. Save and exit, and the script will automatically restart the miner with the new settings!
 
-🕹️ Management Commands
+## 🕹️ Management Commands
 Manage the entire stack with the master script:
 
 Command	Action
@@ -74,7 +74,8 @@ sudo ./monero-docker.sh install	Updates files and starts/restarts the containers
 sudo ./monero-docker.sh config	Opens the .env file to edit your wallet/pool.
 sudo ./monero-docker.sh logs	Streams the raw mining logs in your terminal.
 sudo ./monero-docker.sh uninstall	Stops and removes all containers and files.
-⚠️ Important Notes on Monero Mining
+
+## ⚠️ Important Notes on Monero Mining
 Memory is King: If you are running this on a machine with 4GB of RAM, the OS and Docker will use some. If your miner keeps restarting, you are likely Out Of Memory (OOM). The script restricts the miner to 2800M to prevent your host system from crashing.
 
 Pool Selection: The default pool is MoneroOcean (gulf.moneroocean.stream:10128). MoneroOcean is great because it supports algo-switching (mining whatever is most profitable for your CPU and paying out in XMR).
