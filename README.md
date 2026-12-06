@@ -84,8 +84,8 @@ Earnings: This is CPU mining. Do not expect to get rich. It is designed for hobb
 
 Hardware Limits: Mining will push your CPU to 100% load. Ensure your laptop or PC has adequate cooling! Keep an eye on the CPU temperature on the dashboard.
 
-🤝 Contributing
+## 🤝 Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
-📜 License
+## 📜 License
 Distributed under the MIT License. See LICENSE for more information.
