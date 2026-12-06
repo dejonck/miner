@@ -69,11 +69,12 @@ This will open the .env file in your default text editor. Save and exit, and the
 ## 🕹️ Management Commands
 Manage the entire stack with the master script:
 
-Command	Action
-sudo ./monero-docker.sh install	Updates files and starts/restarts the containers.
-sudo ./monero-docker.sh config	Opens the .env file to edit your wallet/pool.
-sudo ./monero-docker.sh logs	Streams the raw mining logs in your terminal.
-sudo ./monero-docker.sh uninstall	Stops and removes all containers and files.
+| Command | Action |
+| :--- | :--- |
+| `sudo ./monero-docker.sh install` | Updates files and starts/restarts the containers. |
+| `sudo ./monero-docker.sh config` | Opens the `.env` file to edit your wallet/pool. |
+| `sudo ./monero-docker.sh logs` | Streams the raw mining logs in your terminal. |
+| `sudo ./monero-docker.sh uninstall` | Stops and removes all containers and files. |
 
 ## ⚠️ Important Notes on Monero Mining
 Memory is King: If you are running this on a machine with 4GB of RAM, the OS and Docker will use some. If your miner keeps restarting, you are likely Out Of Memory (OOM). The script restricts the miner to 2800M to prevent your host system from crashing.
