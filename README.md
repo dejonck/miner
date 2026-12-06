@@ -39,16 +39,18 @@ No more staring at terminal text. Just run one script and open your browser.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/monero-mining-dashboard.git
-   cd monero-mining-dashboard
-Make the installer executable:
+   git clone https://github.com/dejonck/miner.git
+   cd miner
+   ```
+2. Make the installer executable:
+   ```bash
+   chmod +x monero-docker.sh
+   ```
+3. Run the installer:
+   ```bash
+   sudo ./monero-docker.sh install
+   ```
 
-bash
-chmod +x monero-docker.sh
-Run the installer:
-
-bash
-sudo ./monero-docker.sh install
 This will create the necessary folders, generate the dashboard, and start the miner in the background.
 
 Access your Dashboard:
@@ -59,9 +61,9 @@ http://YOUR_IP_ADDRESS:23472
 We keep your wallet address safe. On the first run, the script generates a .env file.
 
 To change your wallet, pool, or worker name:
-
-bash
-sudo ./monero-docker.sh config
+   ```bash
+   sudo ./monero-docker.sh config
+   ```
 This will open the .env file in your default text editor. Save and exit, and the script will automatically restart the miner with the new settings!
 
 🕹️ Management Commands
